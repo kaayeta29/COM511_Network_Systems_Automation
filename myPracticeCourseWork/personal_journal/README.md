@@ -6,11 +6,11 @@
 |      |      |
 |:---- |:---- |
 | Course and Year | COM511 Network Systems Automation 2026 | 
-| Student Name | |
-| Student Number | |
-| Student Email | |
-| Github Account Username | |
-| Github Submission Repository URL | |
+| Student Name | Kateryna Pakhnyts|
+| Student Number | Q103598251|
+| Student Email | 0pakhk51@solent.ac.uk|
+| Github Account Username |	kaayeta29 |
+| Github Submission Repository URL |https://github.com/kaayeta29/COM511_Network_Systems_Automation |
 
 ## Introduction
 
