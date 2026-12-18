@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Bare Metal Provisioning" id="pxe">
+    <mxGraphModel dx="1732" dy="969" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#17365D;fontSize=19;strokeWidth=2;align=center;verticalAlign=middle;" value="&lt;b&gt;New physical server&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px&quot;&gt;Network boot enabled&lt;/span&gt;" vertex="1">
+          <mxGeometry height="85" width="400" x="225" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#17365D;fontSize=19;strokeWidth=2;align=center;verticalAlign=middle;" value="&lt;b&gt;DHCP Server&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px&quot;&gt;IP address and boot information&lt;/span&gt;" vertex="1">
+          <mxGeometry height="85" width="400" x="225" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#52677D;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#17365D;fontSize=19;strokeWidth=2;align=center;verticalAlign=middle;" value="&lt;b&gt;PXE / iPXE Boot Server&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px&quot;&gt;Network boot files&lt;/span&gt;" vertex="1">
+          <mxGeometry height="85" width="400" x="225" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#52677D;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#17365D;fontSize=19;strokeWidth=2;align=center;verticalAlign=middle;" value="&lt;b&gt;Ubuntu Autoinstall&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px&quot;&gt;Unattended OS installation&lt;/span&gt;" vertex="1">
+          <mxGeometry height="85" width="400" x="225" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#52677D;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#17365D;fontSize=19;strokeWidth=2;align=center;verticalAlign=middle;" value="&lt;b&gt;Ansible Controller&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px&quot;&gt;Packages, SSH, network configuration&lt;/span&gt;" vertex="1">
+          <mxGeometry height="85" width="400" x="225" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#52677D;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#e2f0d9;strokeColor=#82b366;fontColor=#17365D;fontSize=19;strokeWidth=2;align=center;verticalAlign=middle;" value="&lt;b&gt;OpenNMS Monitoring&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px&quot;&gt;Server availability and health&lt;/span&gt;" vertex="1">
+          <mxGeometry height="85" width="400" x="225" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#52677D;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
